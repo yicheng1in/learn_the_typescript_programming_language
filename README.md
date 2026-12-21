@@ -1,0 +1,2 @@
+# learn_the_typescript_programming_language
+Autodidacticism TypeScript programming language
